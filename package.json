@@ -1,0 +1,20 @@
+{
+  "name": "react-curse-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx App.tsx",
+    "build": "rollup -c rollup.config.mjs",
+    "postbuild": "chmod +x dist/cjs/cli.cjs",
+    "link": "npm run build && chmod +x dist/cjs/cli.cjs && npm i -g ."
+  },
+  "dependencies": {
+    "react-curse": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.11.18",
+    "@types/react": "^18.0.27"
+  }
+}
